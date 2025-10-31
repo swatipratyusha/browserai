@@ -1,0 +1,6 @@
+.venv/
+logs/
+tmp/
+
+.env
+*.env
